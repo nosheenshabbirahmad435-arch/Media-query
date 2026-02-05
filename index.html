@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn:hover{
+            background-color: red;
+            scale: 1.25;
+        }
+        .btn-call:active{
+            background-color: green;
+            border-radius: 10px;
+        }
+        .username:focus{
+            background-color: aqua;
+            color: red;
+        }
+        .title::after{
+            content: "  Shabbir  Ahmad";
+        }
+        .title::before{
+            content:"Ms ";
+        }
+        .box{
+            width:100px;
+            height:100px;
+            background-color: cadetblue;
+            animation:Rotating 0.75s 0s infinite linear;
+        }
+            @keyframes Rotating{
+                0%{
+                    transform: rotate(0deg);
+                    margin-left:0px;
+                    /* padding-left: 0px; */
+                }
+                50%{
+                   
+                    transform: rotate(360deg);
+                    margin-left:100px; 
+                }
+                100%{
+                    transform:rotate(0deg) ;
+                    margin-left:0px;
+                    /* padding-left: 100px; */
+                }
+            }
+        .shadow-inset-center {
+	-webkit-animation: shadow-inset-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+	        animation: shadow-inset-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+@-webkit-keyframes shadow-inset-center {
+  0% {
+    -webkit-box-shadow: inset 0 0 0 0 rgba(0, 0, 0, 0);
+            box-shadow: inset 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+  100% {
+    -webkit-box-shadow: inset 0 0 14px 0px rgba(0, 0, 0, 0.5);
+            box-shadow: inset 0 0 14px 0px rgba(0, 0, 0, 0.5);
+  }
+}
+@keyframes shadow-inset-center {
+  0% {
+    -webkit-box-shadow: inset 0 0 0 0 rgba(0, 0, 0, 0);
+            box-shadow: inset 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+  100% {
+    -webkit-box-shadow: inset 0 0 14px 0px rgba(0, 0, 0, 0.5);
+            box-shadow: inset 0 0 14px 0px rgba(0, 0, 0, 0.5);
+  }
+}
+
+    </style>
+</head>
+<body>
+    <h1 class="shadow-inset-center">Pesudo Classes Elments</h1>
+    <h1>Animation, Media Queries</h1>
+    <button class="btn">Enroll Now</button>
+    <button class="btn-call">Call Now</button>
+    <input type="text " class="username">
+    <div class="container"></div>
+    <!--Pesodu Element-->
+    <h1 class="title">Saba</h1>
+    <div class="box"></div>
+</body>
+</html>
